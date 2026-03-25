@@ -7,12 +7,21 @@ Visualizações: gráfico de vendas por mês, gráfico de vendas por produto (5 
 Usaremos o pandas para a manipulação de dados e o matplotlib (ou seaborn) para a criação de gráficos. Este exercício reflete tarefas comuns de análise de dados.
 
 Etapas de desenvolvimento:
+
 Preparar o ambiente e os dados
+
 Instalação de bibliotecas e esqueletos de script
+
 Carregando dados com o pandas
+
 Total de vendas por mês
+
 Produto mais vendido vs. produto de maior receita
+
 Gráfico de vendas por mês
+
 Gráfico dos 5 principais produtos por receita
+
 Implementação e análise dos resultados
+
 Conclusões e extensão
